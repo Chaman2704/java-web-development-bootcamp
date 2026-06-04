@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<hibernate-mapping>
+<class name="addition"  table="addition">
+<id name="id" type="int">
+<generator class="identity"/></id>
+<property name="a" type="int"></property>
+<property name="b" type="int"></property>
+<property name="c" type="int"></property>
+
+
+
+
+</class>
+
+
+
+</hibernate-mapping >

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+    <hibernate-mapping>
+    	<class name="product" table="product">
+    	<id name="id" type="int"> </id>
+    	<property name="P_name" type="string"></property>
+    	<property name="P_price" type="float"></property>
+    	</class>
+    	
+    	<class name="details" table="details">
+    	<id name="id" type="int"></id>
+    	<property name="email" type="string" ></property>
+    	<property name="username" type="string"></property>
+    	<property name="password"  type="int"></property>
+    	
+    	
+    	</class>
+    
+    </hibernate-mapping>
